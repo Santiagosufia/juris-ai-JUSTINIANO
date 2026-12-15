@@ -1,5 +1,5 @@
 /* Service worker: la app y el corpus quedan en caché para uso sin conexión. Los marcadores de versión y de lista de archivos los reemplaza scripts/build.mjs. */
-const VERSION = "1d721ffe70";
+const VERSION = "161dc6d60a";
 const CACHE = `juris-${VERSION}`;
 const ARCHIVOS = ["./","./index.html","./app.js","./styles.css","./corpus.json","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png","./Gelasio-Italic-var-LTDXQ7AD.woff","./Gelasio-var-6OEAZS4W.woff","./Inter-Bold-ZBUXCW3W.woff","./Inter-Medium-XGW6R56M.woff","./Inter-Regular-ZULO43DO.woff","./Inter-SemiBold-LRTUHJ7P.woff","./JetBrainsMono-Bold-B2UYBCMG.woff","./JetBrainsMono-Regular-AP66XSIY.woff"];
 
